@@ -1,0 +1,6 @@
+{
+  "name": "ชีวิต ความผิดพลาด และความทรงจำ",
+  "description": "An interactive reflection companion on life, mistakes, and memories, featuring AI conversation and Gemini Text-to-Speech narration.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
